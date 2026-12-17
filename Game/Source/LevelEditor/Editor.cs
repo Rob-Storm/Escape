@@ -195,10 +195,7 @@ public class Editor : World
             _editorPreferences.Draw();
         }
 
-        if (_context.Layout.ShowLevelSettings)
-        {
-            _levelSettings.Draw();
-        }
+        _levelSettings.Draw();
 
 
         rlImGui.End();

@@ -180,7 +180,7 @@ public class Player : Character
                 GameplayStatics.PlaySoundAtLocation(AssetManager.Load<Sound>(@"Assets\Sounds\SurfaceHit.wav"), trace.Position, 5f);
             }
 
-            Vector3 spawnPos = trace.Position - (Vector3.Normalize(GetForwardVector()) * 0.3f);
+            Vector3 spawnPos = trace.Position - (Vector3.Normalize(GetForwardVector()) * 0.25f);
 
             Effect particleEffect = World.Instance.Spawn<Effect>(new Transform(spawnPos, Transform.Rotation, Vector3.One));
 

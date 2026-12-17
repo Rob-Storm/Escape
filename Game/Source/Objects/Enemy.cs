@@ -61,7 +61,7 @@ public class Enemy : Character
 
                 Vector3 moveDirection = Vector3.Normalize(_player.Transform.Position - Transform.Position);
 
-                Transform.Translate(moveDirection * (float)Time.FrameDelta);
+                Move(moveDirection);
 
                 break;
             case AIState.Attack:

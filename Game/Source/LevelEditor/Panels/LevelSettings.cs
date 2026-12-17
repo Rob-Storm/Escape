@@ -20,7 +20,7 @@ public class LevelSettings : EditorPanel
 
     public override void Draw()
     {
-        ImGui.Begin("Level Settings", ImGuiWindowFlags.NoDocking);
+        ImGui.Begin("Level Settings");
 
         if(ImGui.InputText("Level Name", ref _context.LevelName, 16))
         {

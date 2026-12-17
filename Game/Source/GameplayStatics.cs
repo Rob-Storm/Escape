@@ -38,5 +38,6 @@ public static class GameplayStatics
 
     public static void ChangeMusicTrack(Music music)
     {
+
     }
 }
